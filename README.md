@@ -14,10 +14,9 @@
 
 <br/>
 
-### 📊 GitHub Stats
 
+### 📈 Contribution Graph
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=giangtruongtg&show_icons=true&bg_color=0f172a&title_color=38bdf8&text_color=cbd5e1&icon_color=2dd4bf&border_color=1e293b&hide_border=false" />
-  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=giangtruongtg&layout=compact&bg_color=0f172a&title_color=38bdf8&text_color=cbd5e1&border_color=1e293b&hide_border=false" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=giangtruongtg>&bg_color=0f172a&color=38bdf8&line=2dd4bf&point=818cf8&area=true&hide_border=true" width="100%" />
 </div>
