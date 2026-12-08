@@ -10,12 +10,33 @@
 
 <br />
 
-### 📈 Contribution Graph
+### 📊 GitHub Activity
 
 <div align="center">
-  <img
-  src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=giangtruongtg&amp;bg_color=0f172a&amp;color=38bdf8&amp;line=2dd4bf&amp;point=818cf8&amp;area=true&amp;hide_border=true"
-  alt="Contribution Graph"
-  width="100%"
-/>
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="./assets/overview.dark.svg"
+    />
+    <img
+      src="./assets/overview.light.svg"
+      alt="GitHub statistics"
+      width="100%"
+    />
+  </picture>
+
+  <br />
+
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="./assets/contributions.dark.svg"
+    />
+    <img
+      src="./assets/contributions.light.svg"
+      alt="Contributions over the last 12 months"
+      width="100%"
+    />
+  </picture>
+</div>
 </div>
