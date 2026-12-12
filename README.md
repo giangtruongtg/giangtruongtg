@@ -9,8 +9,3 @@
 </div>
 
 <br />
-
-### GitHub Activity
-<div align="center">
-  <img src="./assets/activity.svg" alt="GitHub activity" width="100%" />
-</div>
