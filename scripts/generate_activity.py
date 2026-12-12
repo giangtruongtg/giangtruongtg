@@ -12,7 +12,7 @@ QUERY = """
 query($login:String!){
   user(login:$login){
     followers{totalCount}
-    repositories(ownerAffiliation:OWNER,isFork:false,privacy:PUBLIC,first:100){nodes{stargazerCount}}
+    repositories(ownerAffiliations:OWNER,isFork:false,privacy:PUBLIC,first:100){nodes{stargazerCount}}
     contributionsCollection{contributionCalendar{totalContributions
       weeks{contributionDays{date contributionCount}}}}
   }
