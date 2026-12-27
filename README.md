@@ -12,5 +12,5 @@
 
 ## GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=giangtruongtg&show_icons=true&theme=github_dark)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=giangtruongtg&layout=compact&theme=github_dark)
+![GitHub Stats](./profile/stats.svg)
+![Top Languages](./profile/top-langs.svg)
