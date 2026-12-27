@@ -1,32 +1,38 @@
-name: Update GitHub activity
+name: Update README cards
 
 on:
   schedule:
-    - cron: "0 */6 * * *"   # cập nhật mỗi 6 giờ
+    - cron: "0 3 * * *"   # 10:00 sáng giờ Việt Nam
   workflow_dispatch:
-  push:
-    paths: ["scripts/generate_activity.py"]
 
 permissions:
   contents: write
 
 jobs:
-  update:
+  build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+
+      - name: Generate stats card
+        uses: stats-organization/github-readme-stats-action@v2
         with:
-          python-version: "3.12"
-      - name: Generate activity.svg
-        env:
-          # Nếu muốn tính cả contribution private: tạo secret GH_TOKEN (PAT, scope read:user)
-          GH_TOKEN: ${{ secrets.GH_TOKEN || github.token }}
-          GH_LOGIN: ${{ github.repository_owner }}
-        run: python scripts/generate_activity.py
-      - name: Commit if changed
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&theme=github_dark
+          path: profile/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate top languages card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&theme=github_dark
+          path: profile/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit cards
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/activity.svg
-          git diff --staged --quiet || (git commit -m "chore: update activity card" && git push)
+          git add profile/*.svg
+          git diff --cached --quiet || (git commit -m "Update README cards" && git push)
